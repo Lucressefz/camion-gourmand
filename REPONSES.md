@@ -24,4 +24,4 @@ Il ne faut modifier aucun fichier, car des composants qui servent de moules ont 
 
 Q6. 
 
-Dans App, toutes les quantités sont au même endroit et restent intactes, même quand une carte disparaît. Il suffit ensuite de passer à chaque carte sa quantité en prop.
+Dans CartePlat, car si on la variable ailleurs, elle sera actualisée pour toutes les cartes.
