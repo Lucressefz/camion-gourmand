@@ -5,22 +5,32 @@ import SectionMenu from "./components/SectionMenu.jsx";
 import { useState } from "react";
 
 function App() {
-  const [vegeSeulement, setVegeSeulement] = useState(false);
+const [vegeSeulement, setVegeSeulement] = useState(false);
+  const [masquerEpuises, setMasquerEpuises] = useState(false);
 
-  const platsVisibles = vegeSeulement
-    ? menu.filter((p) => p.vegetarien)
-    : menu;
+  const platsVisibles = menu.filter((plat) => {
+    if (vegeSeulement && !plat.vegetarien) return false;
+    if (masquerEpuises && plat.epuise) return false;
+    return true;
+  });
+
 
   return (
     <main>
       <Entete nom={NOM} slogan={SLOGAN} />
-
       <div className="filtres">
         <button
           className={vegeSeulement ? "actif" : ""}
           onClick={() => setVegeSeulement(!vegeSeulement)}
         >
           {vegeSeulement ? "Voir tout le menu" : "Végétarien uniquement"}
+        </button>
+
+        <button
+          className={masquerEpuises ? "actif" : ""}
+          onClick={() => setMasquerEpuises(!masquerEpuises)}
+        >
+          {masquerEpuises ? "Masquer les plats épuisés" : "Afficher les plats épuisés "}
         </button>
       </div>
 
