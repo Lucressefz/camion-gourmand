@@ -21,3 +21,7 @@ La console affiche : " react-dom_client.js?v=9d0fad68:14200 Each child in a list
 Q5. 
 
 Il ne faut modifier aucun fichier, car des composants qui servent de moules ont été crées donc si on ajoute un plat ou on en supprime un, ça n'a pas d'impat sur le fonctionnement de l'applictaion.
+
+Q6. 
+
+Dans App, toutes les quantités sont au même endroit et restent intactes, même quand une carte disparaît. Il suffit ensuite de passer à chaque carte sa quantité en prop.
