@@ -8,7 +8,7 @@ function App() {
     <main>
       <Entete nom={NOM} slogan={SLOGAN} />
       {CATEGORIES.map(({ id, titre }) => (
-        <SectionMenu key={id} titre={titre} plats={menu.filter((p) => p.categorie === id)} />
+        <SectionMenu key={id}  titre={titre} plats={menu.filter((p) => p.categorie === id)} />
       ))}
     </main>
   );

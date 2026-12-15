@@ -13,3 +13,7 @@ Q3.
 
 Dans CartePlat, ce qui décide est la propriété de type boolean nommé "végétarien". Il s'agit d'un rendu conditionnel.
 
+Q4.
+
+La propriété Key sert d'identifiant unique à un élément d'une liste donnée. 
+La console affiche : " react-dom_client.js?v=9d0fad68:14200 Each child in a list should have a unique "key" prop." 
